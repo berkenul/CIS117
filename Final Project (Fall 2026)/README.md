@@ -6,10 +6,10 @@ It has a Tkinter GUI.
 
 ## Demo video
 
-[Watch the demo video](PUT_YOUR_VIDEO_LINK_HERE)
+[Watch the demo video](https://drive.google.com/file/d/1ySbnAZX4KqaQ_tWiscdcxphv0DctR2WA/view?usp=sharing)
 
 ## Files
-
+git 
 - `main.py` – the GUI (Tkinter), starts the app
 - `gemini_helper.py` – asks Gemini for the words and the quiz, calculates the score
 - `database.py` – SQLite functions (save session, save score, get history)
